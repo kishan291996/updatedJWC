@@ -1,0 +1,7 @@
+Sitemap: https://www.jioworldcentre.com/sitemap.xml
+User-agent: *
+Allow: /
+Disallow: /campaign-chatbot
+Disallow: /newsroom
+Disallow: /tcc
+Disallow: /?news

@@ -1,0 +1,24 @@
+{
+  "production": "false",
+  "env":"qa",
+  "getComponentUrl": "https://jwcuat.ril.com/fetchinforedis/",
+  "staticUrlForImgNew": "https://jwcuat.ril.com",
+  "getSubscriptionUrl": "https://jwcuat.ril.com/fetchinfo/",
+  "getOtpUrl": "https://jwcuat.ril.com/userprofile/",
+  "instaFeedUrl": "https://www.instagram.com/p/",
+  "exhibitorLogin": "https://scmpfqa.ril.com/eventexhibitorv2/login?siteCode=EC00000001",
+  "recaptchaSiteKey": "6LcBTMseAAAAAGU0I2ohJ2ER4U4UJ_yRFQ2N_P_S",
+  "tccUrl": "https://tccuat.ril.com",
+  "checkEnv": "QA",
+  "certificateURL" : [
+    "https://drive.google.com/file/d/1O4mi3H2hH_F2JZSf_P9-tHSRJUkETkta/view?usp=drive_link",
+    "https://drive.google.com/file/d/1Mw0bfHzWV9wWM-RiM88gPCUqfPIcdY2r/view?usp=drive_link",  
+    "https://drive.google.com/file/d/1IKcWkESvTDuy-0lE6jVUa7V7vWze7ljd/view?usp=drive_link",
+    "https://drive.google.com/file/d/18z7Wxj8iWtqcR1oTxV17AQ7W4c3HUpVg/view?usp=sharing",
+    "https://drive.google.com/file/d/1mcF_kZkP1U_THyI7DoekMobLqmK_wokl/view?usp=sharing",
+    "https://drive.google.com/file/d/1pDiu_rtM1TW7E4FsgMSmXZseNxzYOXZK/view?usp=sharing",
+    "https://drive.google.com/file/d/1FsN9I_HUoJsSMrHrM8EBX3cvGDioUuRb/view?usp=sharin",
+    "https://drive.google.com/file/d/15IehBf43XnoeRMiuum-Ws4K-l6oMqWf2/view?usp=sharing",
+    "https://drive.google.com/file/d/1grlhHt0QqQ5C01ngm-VpXE_YjQzTYmSZ/view?usp=sharing"
+  ]
+}

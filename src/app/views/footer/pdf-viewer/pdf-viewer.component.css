@@ -1,0 +1,29 @@
+.pdf-viewer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.pdf-viewer iframe {
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 767px) {
+    .pdf-viewer {
+        padding: 5px;
+    }
+
+    .pdf-viewer iframe {
+        max-width: 95%;
+    }
+}
+
+@media print {
+    .pdf-viewer {
+        display: none !important;
+    }
+}
+  

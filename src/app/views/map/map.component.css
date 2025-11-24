@@ -1,0 +1,9 @@
+.access_wrapper_each_copy h3{
+    color: var(--data-access-textColor);
+    margin-bottom: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 20px;
+    line-height: 26px;
+}

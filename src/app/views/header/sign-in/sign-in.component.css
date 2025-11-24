@@ -1,0 +1,15 @@
+.jwc-lportal .jwc_signin .clickable_otp{
+    pointer-events: auto;
+}
+
+.jwc_signin_mobile_otp_wrap {
+    display: block !important;
+}
+
+#jwc_signin_wrap_use--email {
+    display: block !important;
+}
+
+.jwc_signin_email_otp_wrap {
+    display: block !important;
+}

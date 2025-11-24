@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="uuid-4dee1d09-23e2-48e1-a1e9-8631ae2e301b" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .uuid-09f02ea2-f12d-484a-a764-136c25ab7fce {
+        fill: none;
+        stroke: #0050a2;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <line class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" x1="33.77" y1="83.08" x2="33.77" y2="73.12"/>
+  <line class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" x1="33.77" y1="104.98" x2="33.77" y2="95.02"/>
+  <line class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" x1="33.77" y1="126.88" x2="33.77" y2="116.92"/>
+  <path class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" d="m33.77,61.17v-8.11c0-12.89,10.45-23.35,23.35-23.35h100.03c12.89,0,23.35,10.45,23.35,23.35v93.88c0,12.89-10.45,23.35-23.35,23.35H57.11c-12.89,0-23.35-10.45-23.35-23.35v-8.11"/>
+  <g>
+    <rect class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" x="19.51" y="61.17" width="28.51" height="11.95" rx="5.97" ry="5.97"/>
+    <rect class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" x="19.51" y="83.08" width="28.51" height="11.95" rx="5.97" ry="5.97"/>
+    <rect class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" x="19.51" y="104.98" width="28.51" height="11.95" rx="5.97" ry="5.97"/>
+    <rect class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" x="19.51" y="126.88" width="28.51" height="11.95" rx="5.97" ry="5.97"/>
+  </g>
+  <g>
+    <g>
+      <circle class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" cx="86.21" cy="104.41" r="19.73"/>
+      <circle class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" cx="115.68" cy="104.41" r="19.73"/>
+    </g>
+    <polygon class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" points="126.13 86.95 124.86 75.86 136.59 83.65 126.13 86.95"/>
+  </g>
+  <g>
+    <path class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" d="m164.91,144.24l-6.28,14.83-6.28-14.83V47.22c0-3.47,2.81-6.28,6.28-6.28h0c3.47,0,6.28,2.81,6.28,6.28v97.01Z"/>
+    <line class="uuid-09f02ea2-f12d-484a-a764-136c25ab7fce" x1="152.34" y1="61.99" x2="164.91" y2="61.99"/>
+  </g>
+</svg>

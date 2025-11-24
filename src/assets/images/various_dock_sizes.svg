@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48.759" height="48" viewBox="0 0 48.759 48">
+  <g id="Group_4319" data-name="Group 4319" transform="translate(-1008.939 -3050.5)">
+    <g id="Group_4273" data-name="Group 4273">
+      <path id="Path_12011" data-name="Path 12011" d="M0,0H48V48H0Z" transform="translate(1009 3050.5)" fill="#d2d2d2" opacity="0"/>
+      <g id="Group_4271" data-name="Group 4271" transform="translate(427.052 -2014.825)">
+        <path id="Path_12011-2" data-name="Path 12011" d="M619.743,5087.07l-17.788-9.181a.58.58,0,0,0-.526,0l-17.788,9.181a.574.574,0,0,0-.311.51v21.8a.572.572,0,0,0,.573.573h35.575a.573.573,0,0,0,.574-.573v-21.8A.575.575,0,0,0,619.743,5087.07Z" transform="translate(-0.025 -0.548)" fill="none" stroke="#a67d54" stroke-miterlimit="10" stroke-width="1.5"/>
+        <path id="Path_12012" data-name="Path 12012" d="M604.964,5107.884a.753.753,0,0,1-.751-.752v-7.519a.753.753,0,0,1,.751-.751h7.519a.753.753,0,0,1,.752.751v7.519a.753.753,0,0,1-.752.752Z" transform="translate(-1.371 -1.904)" fill="none" stroke="#a67d54" stroke-miterlimit="10" stroke-width="1.5"/>
+        <path id="Path_12013" data-name="Path 12013" d="M592.833,5107.884a.754.754,0,0,1-.752-.752v-7.519a.753.753,0,0,1,.752-.751h7.518a.753.753,0,0,1,.752.751v7.519a.753.753,0,0,1-.752.752Z" transform="translate(-0.589 -1.904)" fill="none" stroke="#a67d54" stroke-miterlimit="10" stroke-width="1.5"/>
+        <rect id="Rectangle_2151" data-name="Rectangle 2151" width="9.022" height="9.022" rx="0.804" transform="translate(596.755 5085.815)" fill="none" stroke="#a67d54" stroke-miterlimit="10" stroke-width="1.5"/>
+        <g id="Group_4271-2" data-name="Group 4271" transform="translate(582.948 5069.325)">
+          <line id="Line_406" data-name="Line 406" x2="39.711" transform="translate(0.357 2.503)" fill="none" stroke="#a67d54" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+          <line id="Line_407" data-name="Line 407" x1="2.494" y2="2.494" transform="translate(37.574 2.511)" fill="none" stroke="#a67d54" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+          <line id="Line_408" data-name="Line 408" x1="2.511" y1="2.511" transform="translate(37.557)" fill="none" stroke="#a67d54" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+          <line id="Line_409" data-name="Line 409" y1="2.494" x2="2.494" fill="none" stroke="#a67d54" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+          <line id="Line_410" data-name="Line 410" x2="2.511" y2="2.511" transform="translate(0 2.495)" fill="none" stroke="#a67d54" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+        </g>
+        <g id="Group_4272" data-name="Group 4272" transform="translate(624.581 5074.72)">
+          <line id="Line_411" data-name="Line 411" y1="35.354" transform="translate(2.503)" fill="none" stroke="#a67d54" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+          <line id="Line_412" data-name="Line 412" x2="2.494" y2="2.494" transform="translate(2.511)" fill="none" stroke="#a67d54" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+          <line id="Line_413" data-name="Line 413" x1="2.511" y2="2.511" fill="none" stroke="#a67d54" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+          <line id="Line_414" data-name="Line 414" x1="2.494" y1="2.494" transform="translate(0 32.86)" fill="none" stroke="#a67d54" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+          <line id="Line_415" data-name="Line 415" y1="2.511" x2="2.511" transform="translate(2.494 32.844)" fill="none" stroke="#a67d54" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

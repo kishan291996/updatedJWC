@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="126" viewBox="0 0 126 126">
+  <g id="Group_1553" data-name="Group 1553" transform="translate(-0.292 -0.292)">
+    <g id="Group_1550" data-name="Group 1550" transform="translate(34.18 29.935)">
+      <path id="Path_8790" data-name="Path 8790" d="M0,0C18.376,0,33.272,13.221,33.272,29.529S18.376,59.058,0,59.058" transform="translate(0 67.472) rotate(-90)" fill="none" stroke="#62ba47" stroke-width="4"/>
+      <g id="Ellipse_19" data-name="Ellipse 19" transform="translate(12.111 0.356)" fill="none" stroke="#62ba47" stroke-width="4">
+        <ellipse cx="17" cy="17.5" rx="17" ry="17.5" stroke="none"/>
+        <ellipse cx="17" cy="17.5" rx="15" ry="15.5" fill="none"/>
+      </g>
+    </g>
+    <g id="Group_1551" data-name="Group 1551" transform="translate(82.536 33.258)">
+      <path id="Path_8790-2" data-name="Path 8790" d="M19.986,0a21.138,21.138,0,0,1,5.788,14.445C25.774,27.078,14.235,37.319,0,37.319" transform="translate(0 52.604) rotate(-90)" fill="none" stroke="#62ba47" stroke-width="4"/>
+      <g id="Ellipse_19-2" data-name="Ellipse 19" transform="translate(0.907 0)" fill="none" stroke="#62ba47" stroke-width="4">
+        <ellipse cx="13.538" cy="13.538" rx="13.538" ry="13.538" stroke="none"/>
+        <ellipse cx="13.538" cy="13.538" rx="11.538" ry="11.538" fill="none"/>
+      </g>
+    </g>
+    <g id="Group_1552" data-name="Group 1552" transform="translate(6.842 33.258)">
+      <path id="Path_8790-3" data-name="Path 8790" d="M19.986,37.319a21.138,21.138,0,0,0,5.788-14.445C25.774,10.241,14.235,0,0,0" transform="translate(0 52.604) rotate(-90)" fill="none" stroke="#62ba47" stroke-width="4"/>
+      <g id="Ellipse_19-3" data-name="Ellipse 19" transform="translate(9.336 0)" fill="none" stroke="#62ba47" stroke-width="4">
+        <ellipse cx="13.538" cy="13.538" rx="13.538" ry="13.538" stroke="none"/>
+        <ellipse cx="13.538" cy="13.538" rx="11.538" ry="11.538" fill="none"/>
+      </g>
+    </g>
+    <rect id="Rectangle_1835" data-name="Rectangle 1835" width="126" height="126" transform="translate(0.292 0.292)" fill="none"/>
+  </g>
+</svg>

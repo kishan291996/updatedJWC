@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="uuid-8d2cf3b5-f0eb-453c-890a-1635252bd1bd" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be {
+        fill: none;
+        stroke: #0050a2;
+        stroke-linecap: round;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <path class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" d="m59.6,67.57h-7.65c-4.13,0-7.48,3.35-7.48,7.48v106.95c0,6.15,4.98,11.13,11.13,11.13h32.7"/>
+  <path class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" d="m49.3,67.57v-4.66c0-11.38,9.22-20.6,20.6-20.6"/>
+  <path class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" d="m118.33,87.26v-12.21c0-4.13-3.35-7.48-7.48-7.48h-26.64"/>
+  <path class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" d="m113.5,67.57v-4.66c0-11.38-9.22-20.6-20.6-20.6"/>
+  <path class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" d="m97.9,42.32V15.99c0-4.13-3.35-7.48-7.48-7.48h-9.32s.6,0,.6,0h-9.32c-4.13,0-7.48,3.35-7.48,7.48v26.32"/>
+  <polyline class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" points="139.56 87.26 84.22 87.26 119.27 135.52 153.31 87.26"/>
+  <line class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" x1="119.27" y1="135.52" x2="119.27" y2="193.13"/>
+  <line class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" x1="101.59" y1="193.13" x2="136.94" y2="193.13"/>
+  <path class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" d="m96.61,104.33s9.7-5.96,22.15,0c12.44,5.96,23.44-1.32,23.44-1.32"/>
+  <line class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" x1="122.21" y1="121.8" x2="162.6" y2="63.67"/>
+  <ellipse class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" cx="154.51" cy="75.36" rx="6.59" ry="5.66" transform="translate(16.46 177.81) rotate(-62.58)"/>
+  <ellipse class="uuid-b0e3cc64-833d-4a3f-92e1-c3bfd21413be" cx="81.4" cy="145.02" rx="20.06" ry="28.05"/>
+</svg>

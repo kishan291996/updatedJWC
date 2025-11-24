@@ -1,0 +1,36 @@
+.news_letter_4 h3::before{
+    content: "";
+    position: absolute;
+    width: 52px;
+    top: -20px;
+    left: 15px;
+    height: 2px;
+    background: var(--data-lineColor);
+}
+.news_letter_4 h3{
+    font-size: 24px;
+    line-height: 36px;
+    margin-bottom: 0;
+}
+/* Visually hidden checkbox, still focusable */
+input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    width: 20px;
+    height: 20px;
+    left: 0;
+    top: 3px;
+    z-index: 1; /* NOT -1 */
+  }
+  
+  /* Checked state */
+  input[type="checkbox"]:checked + label::before {
+    background: #007bff;
+  }
+  
+  /* Focused state */
+  input[type="checkbox"]:focus + label::before {
+    border-color: #000000;
+    outline: 2px solid #000000; /* Optional: outline ring */
+    outline-offset: 2px;
+  }
